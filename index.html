@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Doe Leite, Doe Esperança</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="shortcut icon" href="imagens/logo.png" type="image/x-icon">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <title>Doe Leite, Doe Esperança</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css">
+  <link rel="stylesheet" id="particles-js">
+  </div>
+  <header>
+
+    <img class="logo" src="imagens/logo.png" alt="">
+    <nav class="menu">
+      <a class="ativo" href="index.html">Início</a>
+      <a href="sobre.html">Sobre</a>
+      <a href="ranking.html">Ranking</a>
+      <a href="como-participar.html">Como Participar</a>
+    </nav>
+  </header>
+  <div class="slogan">
+    Doe Leite, Doe esperança
+  </div>
+  <div class="carrossel-container">
+    <div id="carrossel-slide" class="carrossel-slide"></div>
+  </div>
+  <div class="principal">
+    <h2>BEM-VINDO!</h2>
+    <p>Nossa escola está unida em uma campanha de solidariedade: arrecadar leite para quem mais precisa.</p>
+  </div>
+  <div class="pai">
+    <div class="contador" id="contador" data-aos="zoom-in">316 litros arrecadados</div>
+  </div>
+  <script>
+        let contador = document.getElementById("contador");
+        let total = 316;
+        let valor = 0;
+        let incremento = Math.ceil(total / 100);
+        let intervalo = setInterval(() => {
+            valor += incremento;
+            if (valor >= total) {
+                valor = total;
+                clearInterval(intervalo);
+            }
+            contador.textContent = valor + " litros arrecadados";
+        }, 30);
+  </script>
+  <div class="texto-principal">
+    <H2>NÃO SABE O POR QUE DOAR?</h2>
+  </div>
+  <section class="destaques">
+    <div class="grade-destaques">
+      <a class="destaque" href="">
+        <img src="imagens/leiteinicio.png" alt="">
+        <p>Ajude famílias em situação de vulnerabilidade</p>
+      </a>
+
+      <a class="destaque" href="">
+        <img src="imagens/coracao.png" alt="">
+        <p>Um gesto simples que salva vidas</p>
+      </a>
+
+      <a class="destaque" href="">
+        <img src="imagens/caixa.png" alt="">
+        <p>Toda doação vai direto para quem precisa</p>
+      </a>
+    </div>
+  </section>
+  <div class="principalcontainer">
+    <h2>MAIS QUE NÚMEROS, HISTÓRIA DE VIDA!</h2>
+  </div>
+  <div class="div1">
+    <img src="imagens/Ellipse 1.png" alt="SESI Araraquara">
+    <div class="text">
+      <p>SESI Araraquara: Em agosto de 2023 durante um jogo de basquete feminino foram doados 411 litros de leite ao
+        Fundo Social
+        de Solidariedade local.</p>
+    </div>
+  </div>
+
+  <div class="div2">
+    <img src="imagens/Ellipse 3.png" alt="SESI Bauru">
+    <div class="text">
+      SESI Bauru: Em 2018, o “Festival de Musica e Dança do SESI Bauru arrecadou 391 litros de leite para doação. </p>
+    </div>
+  </div>
+
+  <div class="div3">
+    <img src="imagens/Ellipse 2.png" alt="SESI Cuiabá">
+    <div class="text">
+      <p>SESI Cuiabá e Varzea Grande: Em 2020 arrecadou 340 litros no Drive-Thru Solidário.</p>
+    </div>
+  </div>
+  <script src="script.js"></script>
+  <footer>
+    <div class="footer-container">
+      <div class="footer-col">
+        <h4>Campanha do Leite</h4>
+        <p> Uma iniciativa da escola SESI para
+          ajudar pessoas necessitadas.</p>
+      </div>
+
+      <div class="footer-col2">
+        <h4>Links rápido</h4>
+        <p><a href="#">Início</a></p>
+        <p><a href="#">Ranking</a></p>
+        <p><a href="#">Sobre</a></p>
+        <p><a href="#">Como Participar</a></p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contato</h4>
+        <p><a href="https://www.sesisp.org.br/educacao/jaboticabal">Sesi Jaboticabal</a></p>
+        <p><a href="tel:+551632043060">(16) 3204-3060</a></p>
+
+
+      </div>
+    </div>
+  </footer>
+</body>
+
+</html>
